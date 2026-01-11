@@ -12,5 +12,9 @@ I am a graduate in Computer Science and Information Systems. I enjoy solving bus
 ---
 
 ## 📂 Featured Projects
+### Engaging Student Guide Web Application (Computer Science Capstone Project)
+A digital onboarding platform to help first-year students adjust to university life.
 
-### Engaging Student Guide Web Application
+👉 [View full code & repo]: (https://github.com/EthanAllies/ESG)
+
+

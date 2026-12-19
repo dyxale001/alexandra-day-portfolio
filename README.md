@@ -1,6 +1,6 @@
 # alexandra-day-portfolio
 
-Computer Science and Information Systems projects by Alexandra Day, a University of Cape Town graduate with a BCom in Information Systems & Computer Science and a BCom Honours in Information Systems (First Class).
+Computer Science and Information Systems projects by Alexandra Day, a University of Cape Town graduate with a BCom in Information Systems & Computer Science and a BCom Honours in Information Systems.
 
 📍 Cape Town  
 🔗 LinkedIn: www.linkedin.com/in/alexandra-day-aa9a52360
@@ -9,7 +9,7 @@ Computer Science and Information Systems projects by Alexandra Day, a University
 
 ## 🚀 About Me
 
-I am a Computer Science and Information Systems graduate with a passion for solving business problems through technology and building clean, user-friendly systems. I completed my BCom Honours in Information Systems at the University of Cape Town in the First Class.
+I am a Computer Science and Information Systems graduate with a passion for solving business problems through technology and building clean, user-friendly systems.
 
 ---
 
@@ -19,9 +19,7 @@ I am a Computer Science and Information Systems graduate with a passion for solv
 
 An AI-driven investment intelligence platform designed to make advanced market analysis more accessible to retail investors. The platform uses a multi-agent AI system to combine market data, sentiment analysis and quantitative financial indicators to generate personalised investment insights and portfolio recommendations based on user-defined risk profiles.
 
-**Role:** Team Lead — led project direction, development and delivery while actively contributing to the technical implementation.
-
-🏆 Placed third in the Honours Software Development cohort.
+🏆 Placed third in the Honours cohort.
 
 ---
 

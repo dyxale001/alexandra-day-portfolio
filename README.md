@@ -20,7 +20,6 @@ I am a Computer Science and Information Systems graduate with a passion for solv
 An AI-driven investment intelligence platform designed to make advanced market analysis more accessible to retail investors. The platform uses a multi-agent AI system to combine market data, sentiment analysis and quantitative financial indicators to generate personalised investment insights and portfolio recommendations based on user-defined risk profiles.
 
 🔗 Live Demo: https://alphaswarm.site/   
-💻 GitHub Repository: https://github.com/dyxale001/ImpactAlphaSwarm
 
 🏆 Placed third in the Honours cohort.
 

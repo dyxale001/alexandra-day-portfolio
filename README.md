@@ -19,6 +19,9 @@ I am a Computer Science and Information Systems graduate with a passion for solv
 
 An AI-driven investment intelligence platform designed to make advanced market analysis more accessible to retail investors. The platform uses a multi-agent AI system to combine market data, sentiment analysis and quantitative financial indicators to generate personalised investment insights and portfolio recommendations based on user-defined risk profiles.
 
+🔗 Live Demo: https://alphaswarm.site/   
+💻 GitHub Repository: https://github.com/dyxale001/ImpactAlphaSwarm
+
 🏆 Placed third in the Honours cohort.
 
 ---
@@ -30,7 +33,7 @@ A digital onboarding platform designed to help first-year students adjust to uni
 🔗 Live Demo: https://esg-uct.web.app/dashboard  
 💻 GitHub Repository: https://github.com/EthanAllies/ESG  
 
-⚠️ If the data on the website does not load initially, the MongoDB database may have entered an idle state due to inactivity.
+⚠️ If the data on the website does not load, the MongoDB database may have entered an idle state due to inactivity.
 
 ---
 
@@ -40,3 +43,6 @@ A nearly fully functional e-commerce platform for purchasing squash gear online.
 
 🔗 Live Demo: https://thesquashhub-ac81e.web.app/index.html  
 💻 GitHub Repository: https://github.com/dyxale001/TheSquashHub
+
+⚠️ If the data on the website does not load, the database may have entered an idle state due to inactivity.
+
